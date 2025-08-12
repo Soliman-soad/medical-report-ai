@@ -10,3 +10,6 @@ SQLAlchemy
 openai
 chromadb
 langchain_openai
+google-search-results  # SerpAPI for web search
+langchain-experimental
+openpyxl  # For Excel file handling
